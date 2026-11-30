@@ -8,9 +8,13 @@ O Aurora é baseado no MTA Neon e tem como objetivo levar a experiência multipl
 ---
 
 [![Discord](https://img.shields.io/badge/Discord-Entrar%20no%20servidor-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3rEsmBkxNJ)
+
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv7--A%20%2832%20bits%29%20%2F%20ARMv8--A%20%2864%20bits%29-007ACC?style=for-the-badge)
+
 ![Team](https://img.shields.io/badge/Team-5%20Developers-8A2BE2?style=for-the-badge)
+
 ![Status](https://img.shields.io/badge/Status-In%20Development-E6A23C?style=for-the-badge)
 
 ---
