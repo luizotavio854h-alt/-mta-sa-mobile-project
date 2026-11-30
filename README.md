@@ -7,24 +7,11 @@ O Aurora é baseado no MTA Neon e tem como objetivo levar a experiência multipl
 
 ---
 
-## Informações do projeto
-
-![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white)
+[![Discord](https://img.shields.io/badge/Discord-Entrar%20no%20servidor-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nw8XvsJjND)
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv8--A%20%2F%20ARM64-007ACC?style=flat-square)
 ![Team](https://img.shields.io/badge/Team-5%20Developers-8A2BE2?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In%20Development-E6A23C?style=flat-square)
-
-| Informação | Detalhes |
-|---|---|
-| Nome | MTA SA Mobile Aurora |
-| Plataforma | Android |
-| Arquitetura | ARMv8-A / ARM64 |
-| Sistema mínimo | Android 8.0+ |
-| Linguagens | Java, Kotlin, C/C++ e Lua |
-| Base do projeto | MTA Neon |
-| Equipe | 5 desenvolvedores |
-| Situação | Em desenvolvimento |
 
 ---
 
@@ -48,8 +35,6 @@ A proposta é oferecer uma experiência multiplayer mobile integrada à comunida
 ---
 
 ## Requisitos
-
-Para executar o projeto, são necessários:
 
 - Dispositivo Android com arquitetura ARM64.
 - Android 8.0 ou superior.
@@ -152,7 +137,7 @@ O progresso é atualizado conforme os recursos são implementados e testados. A 
 
 ## Estrutura do projeto
 
-A organização abaixo representa uma estrutura de referência para o desenvolvimento no Android Studio. Os diretórios devem respeitar os caminhos reais utilizados pelo Gradle, CMake e JNI do projeto.
+A organização abaixo representa uma estrutura de referência para o desenvolvimento no Android Studio. Os diretórios devem respeitar os caminhos reais utilizados pelo Gradle, CMake e JNI.
 
 ```text
 MTA-SA-Mobile-Aurora/
@@ -162,7 +147,6 @@ MTA-SA-Mobile-Aurora/
 │   │
 │   └── src/
 │       └── main/
-│           │
 │           ├── AndroidManifest.xml
 │           │
 │           ├── java/
@@ -229,7 +213,7 @@ MTA-SA-Mobile-Aurora/
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/MTA-SA-Mobile-Aurora.git
+git clone https://github.com/luizotavio854h-alt/MTA-SA-Mobile-Aurora.git
 cd MTA-SA-Mobile-Aurora
 ```
 
@@ -271,114 +255,73 @@ Alterações devem preservar a compatibilidade entre os componentes Java/Kotlin,
 
 ## Contribuição
 
-Contribuições são bem-vindas, desde que respeitem as regras e os objetivos do MTA SA Mobile Aurora.
-
-### Como contribuir
-
-1. Faça um fork do repositório.
-2. Crie uma branch para sua alteração.
-3. Implemente a funcionalidade ou correção.
-4. Teste as alterações antes de enviar.
-5. Faça commits claros e objetivos.
-6. Abra um Pull Request explicando o que foi alterado.
-
-### Padrões de contribuição
-
-- Mantenha o código organizado e legível.
-- Evite alterações que não estejam relacionadas ao objetivo da contribuição.
-- Não remova funcionalidades existentes sem justificativa.
-- Preserve a compatibilidade entre Android, JNI e código nativo.
-- Documente funcionalidades novas quando necessário.
-- Não envie tokens, senhas, chaves privadas ou credenciais.
-- Não inclua arquivos proprietários ou materiais sem autorização.
-- Informe problemas conhecidos e limitações da implementação.
-
-### Pull Requests
-
-Todo Pull Request poderá passar por análise da equipe antes de ser integrado.
-
-A equipe poderá solicitar ajustes, testes adicionais ou alterações na implementação.
-
-Contribuições não são automaticamente aceitas apenas por terem sido enviadas.
-
-### Bugs e sugestões
-
-Ao reportar um problema, procure informar:
-
-- Versão utilizada.
-- Modelo do dispositivo e versão do Android.
-- Etapas para reproduzir o problema.
-- Comportamento esperado.
-- Comportamento observado.
-- Logs relevantes, quando disponíveis.
+> [!IMPORTANT]
+> **REGRAS DE CONTRIBUIÇÃO**
+>
+> Contribuições para o MTA SA Mobile Aurora devem respeitar os objetivos, a organização e as condições de uso do projeto.
+>
+> **Como contribuir**
+>
+> 1. Faça um fork do repositório.
+> 2. Crie uma branch para sua alteração.
+> 3. Implemente a funcionalidade ou correção.
+> 4. Teste suas alterações.
+> 5. Faça commits claros e objetivos.
+> 6. Envie um Pull Request explicando as modificações.
+>
+> **Diretrizes**
+>
+> - Mantenha o código organizado.
+> - Preserve a compatibilidade com Android, JNI e C/C++.
+> - Não envie credenciais ou informações privadas.
+> - Não inclua materiais proprietários sem autorização.
+> - Documente funcionalidades novas.
+> - Informe problemas conhecidos.
+>
+> Todo Pull Request será analisado pela equipe, que poderá solicitar alterações antes da aprovação.
 
 ---
 
 ## Licença e condições de uso
 
-O MTA SA Mobile Aurora é um projeto independente, e seu código está sujeito às condições de licenciamento aplicáveis a cada componente.
-
-### Código do projeto
-
-As partes originais desenvolvidas pela equipe Aurora poderão ser utilizadas, modificadas ou distribuídas somente mediante autorização expressa dos respectivos titulares, quando não estiverem cobertas por outra licença aplicável.
-
-É proibido, sem autorização dos titulares:
-
-- Comercializar o projeto ou suas partes proprietárias.
-- Redistribuir versões modificadas de componentes proprietários.
-- Remover avisos de autoria, direitos autorais ou identificação de licença.
-- Apresentar o projeto como produto oficial da Rockstar Games ou do MTA.
-- Utilizar marcas, nomes ou materiais de terceiros de maneira que sugira uma parceria ou aprovação inexistente.
-
-### Componentes de terceiros
-
-O projeto utiliza ou pode utilizar componentes de terceiros, cada um sujeito à sua própria licença.
-
-As licenças originais e os avisos de direitos autorais desses componentes devem ser preservados.
-
-Nenhuma condição desta seção substitui ou anula as licenças aplicáveis aos componentes de terceiros.
-
-### Contribuições
-
-Ao enviar uma contribuição, o autor declara que possui os direitos necessários para disponibilizar o conteúdo enviado e autoriza sua utilização e integração ao projeto conforme a licença aplicável ao componente.
-
-O envio de uma contribuição não transfere automaticamente a propriedade intelectual do código à equipe Aurora.
-
-### Propriedade intelectual
-
-Os direitos sobre cada componente pertencem aos seus respectivos titulares.
-
-O nome MTA SA Mobile Aurora e sua identidade visual não representam afiliação oficial com a Rockstar Games, Take-Two Interactive ou os responsáveis pelo Multi Theft Auto.
-
-### Aviso sobre licenciamento
-
-O repositório possui componentes derivados e dependências que podem estar sujeitos a licenças como a GNU AGPL-3.0 e outras licenças de código aberto.
-
-As condições dessas licenças continuam válidas e não podem ser substituídas por uma licença proprietária. As regras proprietárias desta seção aplicam-se somente aos componentes sobre os quais a equipe Aurora possui direitos suficientes para estabelecer essas condições.
+> [!IMPORTANT]
+> **LICENÇA E CONDIÇÕES DE USO**
+>
+> O MTA SA Mobile Aurora é um projeto independente.
+>
+> As partes originais desenvolvidas pela equipe Aurora somente poderão ser utilizadas, modificadas ou distribuídas conforme a autorização dos respectivos titulares.
+>
+> **Restrições de uso**
+>
+> - Não comercializar componentes proprietários sem autorização.
+> - Não redistribuir versões modificadas de componentes proprietários sem autorização.
+> - Não remover avisos de autoria e direitos autorais.
+> - Não apresentar o Aurora como produto oficial da Rockstar Games ou do MTA.
+> - Não utilizar marcas, nomes ou materiais de terceiros de maneira que sugira uma parceria ou aprovação inexistente.
+>
+> **Componentes de terceiros**
+>
+> Cada componente de terceiros permanece sujeito à sua licença original. Todos os avisos de direitos autorais e licenças devem ser preservados.
+>
+> **Licenciamento**
+>
+> Componentes derivados ou dependências sujeitos à GNU AGPL-3.0 e outras licenças continuam protegidos por suas respectivas condições. Esta seção não substitui nem anula essas licenças.
+>
+> As condições proprietárias descritas aqui aplicam-se somente aos componentes sobre os quais a equipe Aurora possui direitos suficientes para estabelecê-las.
 
 ---
 
 ## Equipe
 
-O MTA SA Mobile Aurora é desenvolvido por uma equipe de cinco desenvolvedores.
+O MTA SA Mobile Aurora é desenvolvido por:
 
-| Integrante | Função |
-|---|---|
-| Desenvolvedor 1 | Desenvolvimento |
-| Desenvolvedor 2 | Desenvolvimento |
-| Desenvolvedor 3 | Desenvolvimento |
-| Desenvolvedor 4 | Desenvolvimento |
-| Desenvolvedor 5 | Desenvolvimento |
-
-Os nomes e as responsabilidades dos integrantes podem ser adicionados conforme a equipe definir sua apresentação pública.
-
----
-
-## Comunidade
-
-Entre em contato com a comunidade do projeto pelo Discord:
-
-**[Entrar no Discord](https://discord.gg/pkNUjTBFm9)**
+| Integrante |
+|---|
+| Zyn |
+| Ferreira |
+| Abel |
+| Coreia |
+| Dubas |
 
 ---
 
