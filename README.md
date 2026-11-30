@@ -6,13 +6,11 @@ Cliente multiplayer para Android que permite conectar dispositivos móveis a ser
 O Aurora é baseado no MTA Neon e tem como objetivo levar a experiência multiplayer do MTA:SA para Android, permitindo que jogadores mobile participem da mesma infraestrutura de servidores utilizada pelos jogadores de PC.
 
 ---
-
-[![Discord](https://img.shields.io/badge/Discord-Entrar%20no%20servidor-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nw8XvsJjND)
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Architecture](https://img.shields.io/badge/Architecture-ARMv8--A%20%2F%20ARM64-007ACC?style=flat-square)
-![Team](https://img.shields.io/badge/Team-5%20Developers-8A2BE2?style=flat-square)
-![Status](https://img.shields.io/badge/Status-In%20Development-E6A23C?style=flat-square)
-
+[![Discord](https://img.shields.io/badge/Discord-Entrar%20no%20servidor-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg(https://discord.gg/nw8XvsJjND)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Architecture](https://img.shields.io/badge/Architecture-ARMv7%20%2F%20ARM64-007ACC?style=for-the-badge)
+![Team](https://img.shields.io/badge/Team-5%20Developers-8A2BE2?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Development-E6A23C?style=for-the-badge)
 ---
 
 ## Sobre
