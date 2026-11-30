@@ -2,8 +2,26 @@
 
 [Official website](https://saonlinemobile.web.app/) · [Download the APK](https://saonlinemobile.web.app/en/download)
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DKrpU3e4pF)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20My%20Work-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/samuk190)
+# MTA SA Neon Android
+
+<p align="center">
+  <a href="SEU_LINK_DISCORD">
+    <img src="https://img.shields.io/badge/Discord-JOIN%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=555555" />
+  </a>
+  <a href="SEU_LINK_KOFI">
+    <img src="https://img.shields.io/badge/Ko--fi-SUPPORT%20MY%20WORK-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=555555" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=555555" />
+  <img src="https://img.shields.io/badge/Architecture-ARMv8--A%20%2F%20ARM64-8A2BE2?style=for-the-badge&labelColor=555555" />
+  <img src="https://img.shields.io/badge/Development%20Team-5%20DEVELOPERS-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" />
+</p>
+
+<p align="center">
+  Android multiplayer client for Grand Theft Auto: San Andreas Mobile.
+</p>
 
 A high-performance, native ARM64 (aarch64) Android client port of **Multi Theft Auto: San Andreas** (MTA:SA) powered by the MTA Neon architecture and Grand Theft Auto: San Andreas Mobile engine.
 
