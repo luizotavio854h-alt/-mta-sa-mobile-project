@@ -6,11 +6,13 @@ Cliente multiplayer para Android que permite conectar dispositivos móveis a ser
 O Aurora é baseado no MTA Neon e tem como objetivo levar a experiência multiplayer do MTA:SA para Android, permitindo que jogadores mobile participem da mesma infraestrutura de servidores utilizada pelos jogadores de PC.
 
 ---
-[![Discord](https://img.shields.io/badge/Discord-Entrar%20no%20servidor-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg(https://discord.gg/nw8XvsJjND)
+
+[![Discord](https://img.shields.io/badge/Discord-Entrar%20no%20servidor-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3rEsmBkxNJ)
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Architecture](https://img.shields.io/badge/Architecture-ARMv7%20%2F%20ARM64-007ACC?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Architecture-ARMv7--A%20%2832%20bits%29%20%2F%20ARMv8--A%20%2864%20bits%29-007ACC?style=for-the-badge)
 ![Team](https://img.shields.io/badge/Team-5%20Developers-8A2BE2?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Development-E6A23C?style=for-the-badge)
+
 ---
 
 ## Sobre
@@ -29,13 +31,15 @@ A proposta é oferecer uma experiência multiplayer mobile integrada à comunida
 - Implementar suporte a recursos e eventos Lua.
 - Adaptar os sistemas do jogo para dispositivos Android.
 - Melhorar continuamente compatibilidade, desempenho e estabilidade.
+- Oferecer suporte às arquiteturas ARMv7-A e ARMv8-A.
 
 ---
 
 ## Requisitos
 
-- Dispositivo Android com arquitetura ARM64.
+- Dispositivo Android compatível.
 - Android 8.0 ou superior.
+- Arquitetura ARMv7-A (32 bits) ou ARMv8-A (64 bits), conforme a versão compilada.
 - Cópia própria e legalmente adquirida do GTA San Andreas Mobile v2.10.
 - Conexão com a internet.
 - Servidor MTA:SA compatível.
@@ -169,7 +173,11 @@ MTA-SA-Mobile-Aurora/
 │           │   └── third_party/
 │           │
 │           ├── assets/
+│           │
 │           ├── jniLibs/
+│           │   ├── armeabi-v7a/
+│           │   └── arm64-v8a/
+│           │
 │           └── res/
 │
 ├── Shared/
@@ -211,7 +219,7 @@ MTA-SA-Mobile-Aurora/
 Clone o repositório:
 
 ```bash
-git clone https://github.com/luizotavio854h-alt/MTA-SA-Mobile-Aurora.git
+git clone https://github.com/SEU-USUARIO/MTA-SA-Mobile-Aurora.git
 cd MTA-SA-Mobile-Aurora
 ```
 
@@ -234,6 +242,17 @@ Instale diretamente em um dispositivo conectado:
 ```
 
 No Windows, utilize `gradlew.bat` no lugar de `./gradlew`.
+
+### Arquiteturas Android
+
+O projeto pretende oferecer suporte às seguintes arquiteturas:
+
+| Arquitetura | ABI | Bits |
+|---|---|---|
+| ARMv7-A | `armeabi-v7a` | 32 bits |
+| ARMv8-A | `arm64-v8a` | 64 bits |
+
+O suporte efetivo depende da configuração do Gradle, NDK, bibliotecas nativas e dependências disponíveis para cada arquitetura.
 
 ---
 
